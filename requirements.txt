@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10.0
+# Optional, only for photo mode: auto-detects the face and eyes in your image
+opencv-python>=4.8,<5   # OpenCV 5 dropped the Haar face/eye detectors used here

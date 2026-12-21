@@ -1,0 +1,8 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Licensed / watermarked images kept local only
+assets/abc.jpg
